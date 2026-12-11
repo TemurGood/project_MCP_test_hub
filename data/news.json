@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-12T01:42:00+05:00",
+  "updatedAt": "2026-12-12T01:53:00+05:00",
   "channelUrl": "https://t.me/test_mcp_news_hub_good",
   "items": [
+    {
+      "date": "12.12.2026",
+      "sourceName": "Hacker News (news.ycombinator.com)",
+      "url": "https://openface.co/",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "Представлен OpenFace — некоммерческий распределённый архив открытых ИИ-моделей и датасетов под лицензией MIT без единого центрального хранилища. Веса и данные хранятся с SHA-256 проверкой через BitTorrent v2, HTTP WebSeeds и совместимые с HF_ENDPOINT зеркала, чтобы любой желающий мог раздавать и сохранять открытые модели.",
+      "status": "Опубликовано"
+    },
+    {
+      "date": "12.12.2026",
+      "sourceName": "Хабр (habr.com)",
+      "url": "https://habr.com/ru/companies/bothub/articles/1119112/",
+      "title": "OpenAI выпустила GPT-6.3 Astra",
+      "summary": "OpenAI представила GPT-6.3 Astra — обновление флагманской модели для ChatGPT, Codex и API. Главные изменения коснулись мультимодальности, автономной работы и производительности: модель научилась напрямую анализировать аудио и видео, получила новый режим длительного рассуждения и стала работать быстрее в API.",
+      "status": "Опубликовано"
+    },
+    {
+      "date": "12.12.2026",
+      "sourceName": "DEV Community (dev.to)",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "summary": "Автор протестировал локальный запуск модели Gemma 4 E2B через llama.cpp на ноутбуке с Core i7-1360P и встроенной графикой Intel Iris Xe в трёх режимах питания (low-power, balanced и performance). Встроенный GPU обрабатывает промпты от 64 токенов в 1,81–4,01 раза быстрее CPU, а скорость генерации у них выравнивается в сбалансированном и производительном режимах.",
+      "status": "Опубликовано"
+    },
     {
       "date": "12.12.2026",
       "sourceName": "Hacker News (news.ycombinator.com)",
